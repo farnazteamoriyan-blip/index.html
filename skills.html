@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مهارت‌های من | ابوالفضل کمربندی</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap');
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Vazirmatn', sans-serif;
+            background: linear-gradient(135deg, #061f1c, #0b3530, #102d3a);
+            color: white;
+        }
+
+        header {
+            padding: 22px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #00d6ad;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            border: 1px solid #00d6ad;
+            padding: 10px 20px;
+            border-radius: 25px;
+        }
+
+        .main {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            padding: 35px 7%;
+        }
+
+        .image {
+            width: 52%;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 0 30px #00d6ad55;
+        }
+
+        .content {
+            width: 48%;
+        }
+
+        .content h1 {
+            color: #00e6bd;
+            font-size: 42px;
+        }
+
+        .content p {
+            line-height: 2.2;
+            color: #d7fff4;
+        }
+
+        .skill {
+            background: #ffffff12;
+            border: 1px solid #00d6ad55;
+            padding: 15px;
+            border-radius: 15px;
+            margin: 15px 0;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateX(-8px);
+            background: #00d6ad22;
+        }
+
+        .skill h3 {
+            margin: 0;
+            color: #00e6bd;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #b8e9df;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @media (max-width: 800px) {
+            .main {
+                flex-direction: column;
+            }
+
+            .image, .content {
+                width: 100%;
+            }
+
+            .content h1 {
+                font-size: 30px;
+            }
+        }
+        .skill {
+    animation: showSkill 0.8s ease backwards;
+}
+
+.skill:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.skill:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.skill:nth-child(4) {
+    animation-delay: 0.6s;
+}
+
+.skill:nth-child(5) {
+    animation-delay: 0.8s;
+}
+
+@keyframes showSkill {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.progress {
+    width: 100%;
+    height: 9px;
+    background: #ffffff20;
+    border-radius: 20px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #00d6ad, #8affdf);
+    border-radius: 20px;
+    animation: grow 2s ease;
+}
+
+@keyframes grow {
+    from {
+        width: 0;
+    }
+}
+.progress span {
+    box-shadow: 0 0 10px #00d6ad,
+                0 0 20px #00d6ad;
+    transition: 0.4s;
+}
+
+.skill:hover .progress span {
+    filter: brightness(1.5);
+    box-shadow: 0 0 15px #00ffd5,
+                0 0 30px #00ffd5;
+}
+.image img {
+    transition: 0.5s ease;
+}
+
+.image img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 35px #00ffd5,
+                0 0 60px #00d6ad;
+}
+header {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #00d6ad44;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 {
+    text-shadow: 0 0 15px #00d6ad;
+}
+
+header a {
+    transition: 0.3s;
+}
+
+header a:hover {
+    background: #00d6ad;
+    color: #062c28;
+    box-shadow: 0 0 20px #00d6ad;
+}
+body::before {
+    content: "";
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: #00d6ad;
+    filter: blur(150px);
+    opacity: 0.18;
+    top: 20%;
+    left: -100px;
+    z-index: -1;
+    animation: lightMove 8s ease-in-out infinite alternate;
+}
+
+@keyframes lightMove {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(150px, 100px);
+    }
+}
+.skill {
+    transition: 0.4s ease;
+    border: 1px solid transparent;
+}
+
+.skill:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: #00d6ad;
+    box-shadow: 0 10px 30px #00d6ad35;
+}
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .image img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    header {
+        text-align: center;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>BUSINESS CONSULTANT</h2>
+        <a href="index.html">بازگشت به صفحه اصلی</a>
+    </header>
+
+    <div class="main">
+
+        <div class="image">
+            <img src="images/file_0000000022dc8210adb0dedbcc44ce1c.png" alt="مشاوره و مدیریت کسب و کار">
+        </div>
+
+        <div class="content">
+            <h1>مهارت‌های من</h1>
+
+            <p>
+                ترکیبی از دانش، تجربه و خلاقیت
+                برای ارائه بهترین راهکارهای کسب و کار.
+            </p>
+
+            <div class="skill">
+    <h3>مدیریت کسب و کار</h3>
+    <div class="progress">
+        <span style="width: 90%;"></span>
+    </div>
+</div>
+
+            <div class="skill">
+    <h3>بازاریابی و برندینگ</h3>
+    <div class="progress">
+        <span style="width: 85%;"></span>
+    </div>
+</div>
+
+            <div class="skill">
+    <h3>برنامه‌ریزی استراتژیک</h3>
+    <div class="progress">
+        <span style="width: 80%;"></span>
+    </div>
+</div>
+
+            <div class="skill">
+    <h3>تحلیل داده و گزارش‌گیری</h3>
+    <div class="progress">
+        <span style="width: 75%;"></span>
+    </div>
+</div>
+    </div>
+
+    
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمات من</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Vazirmatn, sans-serif;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid #00d6ad44;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h2 {
+            color: #00d6ad;
+        }
+
+        nav {
+            background: transparent;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #e0fff7;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d6ad;
+        }
+
+        .services-title {
+            text-align: center;
+            margin: 55px 0 35px;
+            color: #00d6ad;
+        }
+
+        .services-container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(0, 214, 173, 0.3);
+            border-radius: 20px;
+            padding: 30px;
+            color: #e0fff7;
+            transition: 0.4s;
+            animation: showCard 0.8s ease backwards;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px #00d6ad35;
+            border-color: #00d6ad;
+        }
+
+        .service-card h2 {
+            color: #00d6ad;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            line-height: 2;
+        }
+
+        .service-icon {
+            font-size: 35px;
+        }
+
+        @keyframes showCard {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .services-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>BUSINESS CONSULTANT</h2>
+
+        <nav>
+            <a href="index.html">خانه</a>
+            <a href="about.html">درباره من</a>
+            <a href="services.html">خدمات</a>
+            <a href="skills.html">مهارت‌ها</a>
+            <a href="index.html#contact">ارتباط با من</a>
+        </nav>
+    </header>
+
+    <h1 class="services-title">خدمات من</h1>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <div class="service-icon">📊</div>
+            <h2>مشاوره کسب‌وکار</h2>
+            <p>
+                بررسی وضعیت کسب‌وکار و ارائه راهکارهای مناسب
+                برای بهبود عملکرد و افزایش بهره‌وری.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📈</div>
+            <h2>بازاریابی و برندینگ</h2>
+            <p>
+                کمک به شناخت بازار هدف، تقویت هویت برند
+                و طراحی مسیر مناسب برای جذب مشتری.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🎯</div>
+            <h2>برنامه‌ریزی استراتژیک</h2>
+            <p>
+                تعیین اهداف کسب‌وکار و تدوین برنامه‌های
+                کاربردی برای رسیدن به موفقیت.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📉</div>
+            <h2>تحلیل و ارزیابی عملکرد</h2>
+            <p>
+                بررسی اطلاعات و عملکرد کسب‌وکار
+                برای شناسایی نقاط قوت و فرصت‌های پیشرفت.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
